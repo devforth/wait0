@@ -10,7 +10,7 @@ docker buildx build \
 	--pull \
 	--no-cache \
 	--tag "devforth/wait0:latest" \
-	--tag "devforth/wait0:1.4.3" \
+	--tag "devforth/wait0:1.4.4" \
 	--push \
 	--file "$repo_root/Dockerfile" \
 	"$repo_root"
