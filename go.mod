@@ -1,6 +1,6 @@
 module wait0
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/expr-lang/expr v1.17.8
